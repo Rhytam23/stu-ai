@@ -617,6 +617,7 @@ export default function AIPlaygroundPage() {
                   className="w-full h-full p-4 bg-[#0d1117] text-white font-mono text-xs focus:outline-none resize-none leading-relaxed"
                   value={activeTab?.content || ""}
                   onChange={(e) => updateActiveCode(e.target.value)}
+                  aria-label="Code editor"
                   placeholder="Write or paste your code here..."
                   spellCheck={false}
                 />
