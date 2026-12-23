@@ -173,6 +173,7 @@ function CodeExplainer({ provider }: { provider: AIProviderId }) {
           onChange={(e) => setCode(e.target.value)}
           rows={12}
           className="w-full bg-[#0d1117] border border-white/10 rounded-xl p-4 text-sm font-mono text-white/90 leading-relaxed resize-y focus:outline-none focus:border-accent-primary/40 transition-colors"
+          aria-label="Your code"
           placeholder="Paste your code here…"
           spellCheck={false}
         />

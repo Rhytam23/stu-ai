@@ -174,6 +174,7 @@ export default function PromptLabPage() {
             onChange={(e) => setPrompt(e.target.value)}
             rows={3}
             className="w-full bg-[#0d1117] border border-white/10 rounded-xl p-4 text-sm text-white leading-relaxed resize-none focus:outline-none focus:border-pink-500/40 transition-colors placeholder-text-muted/50"
+            aria-label="Prompt to analyze"
             placeholder="e.g. Write some code for me"
             onKeyDown={(e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) improve(); }}
           />
